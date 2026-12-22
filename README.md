@@ -1,40 +1,43 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" alt="hi"/> Hey! Nice to see you.</h1>
 
-<p>Welcome to my page!<br/>I'm <b>Abdullah Ehab</b>, an aspiring <b>Frontend & Backend developer</b>.<br/>I'm still in the learning stage, building my skills one project at a time 🚀</p>
+<p>Welcome to my page!<br/>I'm <b>Abdullah Ehab</b>, a <b>Backend-focused developer</b> who also builds frontends.<br/>I'm still in the learning stage, building my skills step by step 🚀</p>
 
-<h3>Things I code with</h3>
+<h3>⚙️ Backend</h3>
+<p>
+  <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
+<p><b>PHP</b> and <b>JavaScript</b> are the main languages I'm focusing on from now on.</p>
+
+<p><b>My backend roadmap (next goals):</b></p>
+<ul>
+  <li>🐘 PHP fundamentals and OOP</li>
+  <li>🗄️ Databases & SQL (MySQL)</li>
+  <li>🌐 HTTP and REST APIs</li>
+  <li>🚀 Laravel</li>
+  <li>🟢 Node.js and Express</li>
+</ul>
+
+<h3>🎨 Frontend</h3>
 <p>
   <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
+<p><b>Next goals:</b> JavaScript (DOM, ES6+), then libraries and frameworks like Bootstrap, Tailwind CSS and React.</p>
+
+<h3>🌱 Where I started</h3>
+<p>
   <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </p>
-
-<h3>My projects</h3>
-<table>
-  <thead align="center">
-    <tr>
-      <td><b>🎁 Project</b></td>
-      <td><b>📝 Description</b></td>
-      <td><b>🛠 Built with</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="YOUR_NETLIFY_LINK"><b>Personal Website</b></a></td>
-      <td>My portfolio: Home, About, Skills and Contact pages</td>
-      <td>HTML</td>
-    </tr>
-  </tbody>
-</table>
+<p>Python was my first step into programming. It's how I understood variables, functions and other core concepts.</p>
 
 <h3>Where to find me</h3>
 <p>
   <a href="mailto:abdullah.talha.eg@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" height="28" /></a>
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.facebook.com/YOUR_FACEBOOK"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/YOUR_GITHUB"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/abdullah-ehap-9a27a0432"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" height="28" /></a>
+  <a href="https://www.facebook.com/share/19mgsipPcn/"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/x_bood_y"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 ---
