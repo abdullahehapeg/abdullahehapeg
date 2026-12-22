@@ -9,14 +9,26 @@
 </p>
 <p><b>PHP</b> and <b>JavaScript</b> are the main languages I'm focusing on from now on.</p>
 
-<p><b>My backend roadmap (next goals):</b></p>
-<ul>
-  <li>🐘 PHP fundamentals and OOP</li>
-  <li>🗄️ Databases & SQL (MySQL)</li>
-  <li>🌐 HTTP and REST APIs</li>
-  <li>🚀 Laravel</li>
-  <li>🟢 Node.js and Express</li>
-</ul>
+<details open>
+<summary><b>🗺️ My backend roadmap</b></summary>
+<br/>
+<ol>
+  <li>✅ Python (basics)</li>
+  <li>Git & GitHub</li>
+  <li>PHP</li>
+  <li>JavaScript</li>
+  <li>Data Structures</li>
+  <li>Algorithms</li>
+  <li>MySQL</li>
+  <li>MongoDB</li>
+  <li>REST APIs</li>
+  <li>Laravel</li>
+  <li>Node.js</li>
+  <li>Express</li>
+  <li>NestJS</li>
+  <li>Docker</li>
+</ol>
+</details>
 
 <h3>🎨 Frontend</h3>
 <p>
@@ -24,7 +36,21 @@
   <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 </p>
-<p><b>Next goals:</b> JavaScript (DOM, ES6+), then libraries and frameworks like Bootstrap, Tailwind CSS and React.</p>
+<details open>
+<summary><b>🗺️ My frontend roadmap</b></summary>
+<br/>
+<ol>
+  <li>✅ HTML</li>
+  <li>✅ CSS</li>
+  <li>JavaScript</li>
+  <li>Bootstrap</li>
+  <li>Tailwind CSS</li>
+  <li>Sass</li>
+  <li>TypeScript</li>
+  <li>React</li>
+  <li>Next.js</li>
+</ol>
+</details>
 
 <h3>🌱 Where I started</h3>
 <p>
